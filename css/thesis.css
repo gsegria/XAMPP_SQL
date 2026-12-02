@@ -1,3 +1,27 @@
+/* =================================
+   Thesis Page - Independent Layout
+   不影響原本 Portfolio
+================================= */
+
+.thesis-page .wrap {
+    width: 100%;
+    max-width: 1400px;
+    margin: 24px auto;
+    padding: 16px;
+    display: block;
+}
+
+.thesis-page .rightCol {
+    width: 100%;
+    min-width: 0;
+}
+
+.thesis-page .thesis-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
 
 /* ================================
    Thesis Abstract - Clean Layout
