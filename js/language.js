@@ -1,5 +1,3 @@
-
-<script>
 let currentLanguage = "zh";
 
 function toggleLanguage() {
@@ -107,4 +105,3 @@ function toggleLanguage() {
         ? "Ping Hsu | Interactive Portfolio"
         : "Ping Hsu | 個人作品集";
 }
-</script>
