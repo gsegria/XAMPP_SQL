@@ -33,16 +33,39 @@ function toggleLanguage() {
     // Profile
     setText("#section1 .portfolio-heading h2",
         "個人介紹 (Profile)", "Profile");
-    setText("#section1 .portfolio-heading > p:last-child",
-        "Python、XAMPP、JavaScript、HTML、C/C++ 等技術",
-        "Technologies: Python, XAMPP, JavaScript, HTML, C/C++");
+
+    setText("#section1 .profile-subtitle",
+        "ARM / SoC / 嵌入式系統 / Edge AI",
+        "ARM / SoC / Embedded Systems / Edge AI");
+
+    setText("#section1 .profile-description",
+        "具備嵌入式系統、韌體開發及軟硬體整合經驗，專注於 ARM / SoC 平台、Embedded Linux、Edge AI 與 AIoT 技術。熟悉系統架構規劃、技術整合、程式開發及系統驗證，具備跨平台研發與產品整合能力，應用涵蓋工業控制、系統 I/O、AIoT 及醫療電子等領域。",
+        "Experienced in embedded systems, firmware development, and hardware-software integration, with a focus on ARM / SoC platforms, Embedded Linux, Edge AI, and AIoT technologies. Skilled in system architecture planning, technology integration, software development, and system validation, with cross-platform engineering experience across industrial control, system I/O, AIoT, and medical electronics.");
+
+    setText("#section1 .profile-tech-title",
+        "核心技術與開發經驗",
+        "Core Technologies & Engineering Experience");
+    
 
     // Projects
     setText("#projects .portfolio-heading h2",
         "專案作品 (Projects)", "Projects");
-    setText("#projects .portfolio-heading > p:last-child",
+
+    setText("#projects .portfolio-heading > p",
         "依技術領域分類，點擊卡片可展開或收合專案內容。",
         "Projects are organized by technology. Click a card to expand or collapse.");
+
+    setButtons(".project-title", [
+        ["ROCK 5B+ AI / NPU / Firmware", "ROCK 5B+ AI / NPU / Firmware"],
+        ["NVIDIA Jetson AI / GPU / Firmware", "NVIDIA Jetson AI / GPU / Firmware"],
+        ["Python Projects", "Python Projects"],
+        ["Medical / Database Projects", "Medical / Database Projects"],
+        ["Node.js / NPM Projects", "Node.js / NPM Projects"],
+        ["STM32 Firmware Projects", "STM32 Firmware Projects"],
+        ["Dart / Flutter Projects", "Dart / Flutter Projects"],
+        ["XAMPP / HTML / PHP / JavaScript", "XAMPP / HTML / PHP / JavaScript"],
+        ["Certificates", "Certificates"]
+    ]);
 
     setButtons(".project-title", [
         ["ROCK 5B+ AI / NPU / Firmware", "ROCK 5B+ AI / NPU / Firmware"],
