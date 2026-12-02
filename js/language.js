@@ -28,7 +28,7 @@ function toggleLanguage() {
     setButtons(".hero-actions button", [
         ["打開履歷 (Resume)", "Resume"],
         ["學位論文 (Master's Thesis)", "Master's Thesis"],
-        ["論文摘要 (Thesis Abstract)", "Thesis Abstract"]
+        ["論文摘要 (Thesis Abstract)", "Thesis Abstract"],
         ["自我介紹 (Introduction)", "Introduction"]
     ]);
 
