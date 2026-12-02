@@ -80,10 +80,9 @@
 }
 
 /* Abstract Content */
-
 .thesis-content {
-    font-size: 15px;
-    line-height: 1.85;
+    font-size: 17px;
+    line-height: 1.9;
 }
 
 .thesis-section {
@@ -105,8 +104,8 @@
 }
 
 .abstract-en {
-    font-size: 14px;
-    line-height: 1.85;
+    font-size: 16px;
+    line-height: 1.9;
 }
 
 /* Research Topics */
