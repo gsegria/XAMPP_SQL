@@ -53,6 +53,9 @@
                     <button class="btn btn-gradient" onclick="open_master_thesis()">
                         學位論文 (Master's Thesis)
                     </button>
+                    <button class="btn btn-orange" onclick="openThesisAbstract()">
+                        論文摘要 (Thesis Abstract)
+                    </button>
                     <button class="btn btn-orange" onclick="openSelfIntroduce()">
                         自我介紹 (Introduction)
                     </button>
@@ -354,6 +357,7 @@ function toggleLanguage() {
     setButtons(".hero-actions button", [
         ["打開履歷 (Resume)", "Resume"],
         ["學位論文 (Master's Thesis)", "Master's Thesis"],
+        ["論文摘要 (Thesis Abstract)", "Thesis Abstract"]
         ["自我介紹 (Introduction)", "Introduction"]
     ]);
 

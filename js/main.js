@@ -12,6 +12,8 @@ document.querySelectorAll('.leftCol button').forEach(btn=>{
 
 function openResume(){ window.open('resume.html','_blank'); }
 function open_master_thesis(){ window.open('https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22105MHIT1428007%22.&searchmode=basic','_blank'); }
+// Open Master's Thesis Abstract
+function openThesisAbstract() {    window.open(        "docs/Thesis_Abstract.html",        "_blank"    );}
 function openSelfIntroduce(){ window.open('https://www.notion.so/99-Resume-English-33105a5cf4308002ad8ece8c5b070f32?source=copy_link','_blank'); }
 
 function open104Home(){ window.open('https://www.104.com.tw','_blank'); }

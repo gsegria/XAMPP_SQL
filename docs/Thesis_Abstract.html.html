@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Master's Thesis Abstract | Ping Hsu</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        /* ================================
+           Thesis Abstract Page
+        ================================= */
+
+        .thesis-container {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 40px;
+        }
+
+        .thesis-header {
+            text-align: center;
+            padding: 30px 15px;
+            margin-bottom: 30px;
+        }
+
+        .thesis-header .hero-label {
+            color: #0ea5e9;
+            font-weight: 700;
+            letter-spacing: 3px;
+            font-size: 13px;
+        }
+
+        .thesis-header h1 {
+            font-size: clamp(27px, 4vw, 38px);
+            margin: 18px 0;
+            line-height: 1.5;
+        }
+
+        .thesis-header h2 {
+            font-size: clamp(18px, 2.5vw, 24px);
+            color: #0284c7;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .thesis-header p {
+            color: #64748b;
+            line-height: 1.8;
+        }
+
+        /* Thesis Information */
+
+        .thesis-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            padding: 25px;
+            border-radius: 16px;
+            background: rgba(56, 189, 248, 0.07);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            margin-bottom: 40px;
+        }
+
+        .meta-item {
+            padding: 8px 10px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+            line-height: 1.8;
+        }
+
+        .meta-label {
+            display: block;
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 3px;
+        }
+
+        .meta-value {
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        /* Abstract Content */
+
+        .thesis-content {
+            line-height: 2.1;
+            font-size: 16px;
+            color: inherit;
+        }
+
+        .thesis-section {
+            margin-bottom: 45px;
+        }
+
+        .thesis-section h2 {
+            font-size: 23px;
+            color: #0284c7;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid rgba(56, 189, 248, 0.25);
+        }
+
+        .thesis-section p {
+            text-align: justify;
+            line-height: 2.15;
+            margin-bottom: 18px;
+        }
+
+        .abstract-en {
+            font-size: 15px;
+            line-height: 2;
+        }
+
+        /* Research Topics */
+
+        .research-topics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .research-topics span {
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: rgba(14, 165, 233, 0.10);
+            color: #0284c7;
+            border: 1px solid rgba(14, 165, 233, 0.25);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* Back Button */
+
+        .thesis-back {
+            margin-bottom: 25px;
+        }
+
+        .thesis-back a {
+            display: inline-block;
+            text-decoration: none;
+            color: #0284c7;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .thesis-back a:hover {
+            transform: translateX(-4px);
+        }
+
+        .thesis-footer {
+            text-align: center;
+            padding-top: 25px;
+            margin-top: 40px;
+            border-top: 1px solid rgba(148, 163, 184, 0.3);
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 768px) {
+
+            .thesis-container {
+                margin: 15px auto;
+                padding: 22px 18px;
+            }
+
+            .thesis-meta {
+                grid-template-columns: 1fr;
+                padding: 15px;
+            }
+
+            .thesis-header {
+                padding: 20px 5px;
+            }
+
+            .thesis-section h2 {
+                font-size: 20px;
+            }
+
+            .thesis-section p {
+                text-align: left;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="wrap">
+
+    <main class="rightCol">
+
+        <section class="sectionCard portfolio-section thesis-container">
+
+            <!-- Back -->
+            <div class="thesis-back">
+                <a href="../index.html">
+                    ← Back to Portfolio
+                </a>
+            </div>
+
+            <!-- Header -->
+            <header class="thesis-header">
+
+                <p class="hero-label">
+                    ACADEMIC RESEARCH / MASTER'S THESIS
+                </p>
+
+                <h1>
+                    遠端照護系統之開發
+                </h1>
+
+                <h2>
+                    The Development of Telecare System
+                </h2>
+
+                <p>
+                    Master's Thesis · 2017
+                </p>
+
+            </header>
+
+            <!-- Thesis Information -->
+            <div class="thesis-meta">
+
+                <div class="meta-item">
+                    <span class="meta-label">研究生 (Author)</span>
+                    <span class="meta-value">
+                        徐高彬 (Hsu, Kao-Ping)
+                    </span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">指導教授 (Advisor)</span>
+                    <span class="meta-value">
+                        徐復國 (Fu-Kuo Hsu)
+                    </span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">學位類別 (Degree)</span>
+                    <span class="meta-value">碩士 (Master's Degree)</span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">校院名稱 (University)</span>
+                    <span class="meta-value">明新科技大學</span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">系所名稱 (Department)</span>
+                    <span class="meta-value">
+                        電子工程系碩士在職專班
+                    </span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">論文出版年 (Publication Year)</span>
+                    <span class="meta-value">2017</span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">論文頁數 (Pages)</span>
+                    <span class="meta-value">107 Pages</span>
+                </div>
+
+                <div class="meta-item">
+                    <span class="meta-label">論文語言 (Language)</span>
+                    <span class="meta-value">中文 (Chinese)</span>
+                </div>
+
+            </div>
+
+            <div class="thesis-content">
+
+                <!-- Chinese Abstract -->
+                <section class="thesis-section">
+
+                    <h2>
+                        中文摘要 (Chinese Abstract)
+                    </h2>
+
+                    <p>
+                        在這逐漸邁向高齡化與少子化的社會，如何滿足老年人安養之需求一直是政府企待解決的問題，尤其政府將「長照十年 2.0」計畫列為施政重點後，如何開發遠端照護與監控系統來節省人力，已是業界刻不容緩且務必促其實現的主題。本文擬以物聯網及遠端無線監控系統已具備之技術進行智慧型遠端健康照護整合平台之開發，此平台所設計之系統係透過 Gateway 來與外部系統連接，所具備之整體性與完整性極易擴展其應用，可以整合至現有之家電自動化系統中成為物聯網系統的一環，亦可直接安裝於一般之大眾運輸系統及救護車上為民眾的健康建立了一個便利與快速的平台。
+                    </p>
+
+                    <p>
+                        本文利用手持裝置(或伺服器電腦)與 DMA-PAD4421 開發板來完成遠端健康照護管理系統之開發，開發之系統係透過感測器模組、藍芽傳輸模組、Gateway 與無線傳輸裝置將受測者之體溫、血氧、心律和血壓等生理資訊傳送至手持裝置(或伺服器電腦)上，受測者之家人直接由手持裝置上之操控畫面即可完整且清晰的看出受測者之生理資訊與現況，至於專業醫生則可經由所設計之網頁至伺服器電腦中觀看受測者之生理資訊；所設計之系統係透過 Gateway 來與內外部系統連接，目前已順利與長茂科技公司開發之 Cmore 平台完成整合測試，證明此系統已具備與其他物聯網系統搭配使用之能力。
+                    </p>
+
+                </section>
+
+                <!-- English Abstract -->
+                <section class="thesis-section">
+
+                    <h2>
+                        Abstract (English Abstract)
+                    </h2>
+
+                    <p class="abstract-en">
+                        Nowadays, aging population is growing and birth rate is declining. How to take care of the elderly has always been a problem for the government to solve. How to develop remote care and monitoring system to save manpower is an imperative and must-to-solve issue for the industry especially after the government put focus on the project “Long-term care 2.0”. This article is to develop the remote intelligent health care integration platform based on the technologies of Internet of Things and remote wireless monitoring system. The system based on this platform connects with external devices using Gateway. It can easily be applied to existing home automation system to become part of Internet of Things, and be installed in the public transport system and ambulance, which provides a convenient access for the public health.
+                    </p>
+
+                    <p class="abstract-en">
+                        This paper uses a handheld device (or a server computer) and DMA-PAD4421 development board to complete the development of remote health care management system. The subject's temperature, blood oxygen level, heart rate, blood pressure and other physiological information will be transmitted to the handheld device (or server computer) via the sensor module, Bluetooth transmission module, Gateway and wireless transmission device of the development system. The subject’s family can clearly see all the physiological information and current status from the screen of the handheld device, and the medical doctor can access the subject’s physiological information from the server computer through a webpage. This system communicates with others using Gateway. The integration test has been completed with Cmore platform of EverMore Technology, which proves its ability to work with other devices of Internet of Things.
+                    </p>
+
+                </section>
+
+                <!-- Research Technology -->
+                <section class="thesis-section">
+
+                    <h2>
+                        Research Technologies
+                    </h2>
+
+                    <p>
+                        本研究整合遠端生理資訊監測、無線通訊及物聯網平台，
+                        建立可擴充的遠端健康照護系統。
+                    </p>
+
+                    <div class="research-topics">
+
+                        <span>Internet of Things (IoT)</span>
+                        <span>Telecare System</span>
+                        <span>Gateway Integration</span>
+                        <span>DMA-PAD4421</span>
+                        <span>Bluetooth</span>
+                        <span>Wireless Communication</span>
+                        <span>Health Monitoring</span>
+                        <span>Remote Monitoring</span>
+                        <span>Cmore Platform</span>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="thesis-footer">
+
+                <p>
+                    Ping Hsu | Master's Thesis
+                </p>
+
+                <p>
+                    The Development of Telecare System · 2017
+                </p>
+
+                <p>
+                    Embedded Systems · IoT · Remote Health Monitoring
+                </p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
