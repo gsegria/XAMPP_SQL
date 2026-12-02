@@ -1,0 +1,198 @@
+
+/* ================================
+   Thesis Abstract - Clean Layout
+================================ */
+
+.thesis-container {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 30px 38px;
+}
+
+/* Header */
+
+.thesis-header {
+    text-align: center;
+    padding: 20px 10px;
+    margin-bottom: 22px;
+}
+
+.thesis-header .hero-label {
+    color: #0ea5e9;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.thesis-header h1 {
+    font-size: clamp(26px, 3vw, 36px);
+    line-height: 1.35;
+    margin: 10px 0;
+}
+
+.thesis-header h2 {
+    font-size: clamp(17px, 2vw, 22px);
+    color: #0284c7;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.thesis-header p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Thesis Information */
+
+.thesis-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 25px;
+    padding: 18px 24px;
+    border-radius: 12px;
+    background: rgba(56, 189, 248, 0.06);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    margin-bottom: 30px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 7px 5px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+    line-height: 1.5;
+}
+
+.meta-label {
+    flex-shrink: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.meta-value {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Abstract Content */
+
+.thesis-content {
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.thesis-section {
+    margin-bottom: 32px;
+}
+
+.thesis-section h2 {
+    font-size: 21px;
+    color: #0284c7;
+    padding-bottom: 9px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(56, 189, 248, 0.25);
+}
+
+.thesis-section p {
+    text-align: justify;
+    line-height: 1.9;
+    margin: 0 0 14px;
+}
+
+.abstract-en {
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* Research Topics */
+
+.research-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.research-topics span {
+    padding: 6px 13px;
+    border-radius: 20px;
+    background: rgba(14, 165, 233, 0.08);
+    color: #0284c7;
+    border: 1px solid rgba(14, 165, 233, 0.2);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Back Button */
+
+.thesis-back {
+    margin-bottom: 15px;
+}
+
+.thesis-back a {
+    display: inline-block;
+    text-decoration: none;
+    color: #0284c7;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.thesis-back a:hover {
+    transform: translateX(-3px);
+}
+
+/* Footer */
+
+.thesis-footer {
+    text-align: center;
+    padding-top: 16px;
+    margin-top: 25px;
+    border-top: 1px solid rgba(148, 163, 184, 0.3);
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.thesis-footer p {
+    margin: 3px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .thesis-container {
+        margin: 12px auto;
+        padding: 20px 16px;
+    }
+
+    .thesis-meta {
+        grid-template-columns: 1fr;
+        padding: 12px;
+        gap: 2px;
+    }
+
+    .meta-item {
+        flex-wrap: wrap;
+        gap: 4px 8px;
+    }
+
+    .thesis-header {
+        padding: 15px 5px;
+    }
+
+    .thesis-section h2 {
+        font-size: 19px;
+    }
+
+    .thesis-section p {
+        text-align: left;
+    }
+
+    .thesis-content {
+        font-size: 14px;
+    }
+}
