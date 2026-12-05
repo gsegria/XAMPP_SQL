@@ -1,5 +1,5 @@
 // Pingbot.js
-const API_BASE_URL = "https://pingbot-ai.onrender.com";
+const API_BASE_URL = "https://pingbot-ai-oregon-test.onrender.com";
 
 async function sendMessage() {
   const input = document.getElementById("userInput");
