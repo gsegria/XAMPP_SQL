@@ -174,9 +174,21 @@ GitHub Source Code:
 
 https://github.com/gsegria/XAMPP_SQL
 
+
+## 8. PingBot_AI
+
+AI-powered personal portfolio assistant using **Google Gemini API**.
+
+- **AI Model:** Google Gemini
+- **AI Provider:** Google AI (Gemini API)
+- **Backend:** Python Flask
+- **Deployment:** Render (Oregon, USA)
+- **Frontend:** GitHub Pages
+- **Communication:** REST API (HTTP POST)
+
 ---
 
-## 8. License
+## 9. License
 
 This project is maintained as a personal technical portfolio and development showcase.
 

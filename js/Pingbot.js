@@ -1,4 +1,4 @@
-// Pingbot.js
+// Pingbot.js  # USA (Oregon) | Active
 const API_BASE_URL = "https://pingbot-ai-oregon-test.onrender.com";
 
 async function sendMessage() {

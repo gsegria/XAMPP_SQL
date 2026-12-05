@@ -1,5 +1,5 @@
 // chatbot.js
-// PingBot - Gemini API
+// PingBot - Gemini API  # USA (Oregon) | Active
 const API_BASE_URL = "https://pingbot-ai-oregon-test.onrender.com";
 
 const chatbox = document.getElementById("chatbox");
