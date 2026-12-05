@@ -1,6 +1,6 @@
 // chatbot.js
 // PingBot - Gemini API
-const API_BASE_URL = "https://pingbot-ai.onrender.com";
+const API_BASE_URL = "https://pingbot-ai-oregon-test.onrender.com";
 
 const chatbox = document.getElementById("chatbox");
 const userInput = document.getElementById("userInput");
